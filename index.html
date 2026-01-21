@@ -1,0 +1,73 @@
+
+<!--
+Delivery Exception Management Dashboard
+Frontend Intern Assignment
+Technologies: HTML, CSS, JavaScript (No frameworks)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Delivery Exception Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Delivery Exception Management Dashboard</h1>
+
+  <section id="form-section"></section>
+
+  <section id="filter-section"></section>
+
+  <section id="table-section"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<section id="form-section">
+  <h2>Report Delivery Issue</h2>
+
+  <form id="exceptionForm">
+
+    <input type="text" id="deliveryId" placeholder="Delivery ID" required>
+    <input type="text" id="customerName" placeholder="Customer Name" required>
+
+    <select id="issueType" required>
+      <option value="">Select Issue Type</option>
+      <option>Address Not Found</option>
+      <option>Customer Not Available</option>
+      <option>Payment Issue</option>
+      <option>Package Damaged</option>
+    </select>
+
+    <div class="priority">
+      <label><input type="radio" name="priority" value="Low"> Low</label>
+      <label><input type="radio" name="priority" value="Medium"> Medium</label>
+      <label><input type="radio" name="priority" value="High"> High</label>
+    </div>
+
+    <textarea id="notes" placeholder="Notes (optional)"></textarea>
+
+    <button type="submit">Submit Issue</button>
+
+  </form>
+</section>
+<section id="table-section">
+  <h2>Reported Issues</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Delivery ID</th>
+        <th>Customer</th>
+        <th>Issue</th>
+        <th>Priority</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody id="tableBody">
+    </tbody>
+  </table>
+</section>
